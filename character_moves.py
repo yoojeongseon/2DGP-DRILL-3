@@ -1,5 +1,7 @@
 from pico2d import *
 
+from character_moves_copilot import move_in_triangle
+
 open_canvas()
 
 boy = load_image('character.png')
@@ -15,15 +17,19 @@ def move_top():
     pass
 def move_bottom():
     print('Moving botton')
+    for x in range(800, 0, -5):
+        draw_boy(x, 50)
     pass
 def move_left():
     print('Moving left')
+    for y in range(0, 600, 5):
+        draw_boy(50, y)
     pass
 
 
 def move_in_rectangle():
     print("Moving in rectangle")
-    #move_top()
+    move_top()
     move_right()
     move_bottom()
     move_left()
@@ -48,8 +54,9 @@ def draw_boy(x: float, y: float):
 
 
 while True:
-    move_in_rectangle()
+    #move_in_rectangle()
     #move_circle()
+    move_in_triangle()
     pass
 
 close_canvas()
