@@ -3,10 +3,29 @@ from pico2d import *
 open_canvas()
 
 boy = load_image('character.png')
+def move_right():
+    print('Moving right')
+    pass
+def move_top():
+    print('Moving top')
+    for x in range(0, 800, 5):
+        draw_boy(x, 550)
+    pass
+def move_bottom():
+    print('Moving botton')
+    pass
+def move_left():
+    print('Moving left')
+    pass
 
 
 def move_in_rectangle():
     print("Moving in rectangle")
+    move_top()
+    move_right()
+    move_bottom()
+    move_left()
+
     pass
 
 def move_circle():
@@ -16,16 +35,19 @@ def move_circle():
         x = r * math.cos(math.radians(deg)) + 400
         y = r * math.sin(math.radians(deg)) + 300
 
-
-        clear_canvas_now()
-        boy.draw_now(x,y)
-        delay(0.1)
+        draw_boy(x, y)
     pass
+
+
+def draw_boy(x: float, y: float):
+    clear_canvas_now()
+    boy.draw_now(x, y)
+    delay(0.1)
 
 
 while True:
     move_in_rectangle()
-    move_circle()
+    #move_circle()
     pass
 
 close_canvas()
