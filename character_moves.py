@@ -65,6 +65,12 @@ def move_in_triangle():
         x = 100 + (700 - 100) * (i / 100)
         y = 100
         draw_boy(x, y)
+    # 세 번째 변
+    for i in range(0, 100, 2):
+        x = 700 + (400 - 700) * (i / 100)
+        y = 100 + (500 - 100) * (i / 100)
+        draw_boy(x, y)
+
 
 
 while True:
