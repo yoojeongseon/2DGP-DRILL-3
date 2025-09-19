@@ -5,6 +5,8 @@ open_canvas()
 boy = load_image('character.png')
 def move_right():
     print('Moving right')
+    for y in range(600,0 , -5):
+        draw_boy(750, y)
     pass
 def move_top():
     print('Moving top')
@@ -21,7 +23,7 @@ def move_left():
 
 def move_in_rectangle():
     print("Moving in rectangle")
-    move_top()
+    #move_top()
     move_right()
     move_bottom()
     move_left()
