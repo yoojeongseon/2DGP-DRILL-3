@@ -51,11 +51,19 @@ def draw_boy(x: float, y: float):
     clear_canvas_now()
     boy.draw_now(x, y)
     delay(0.1)
+
+
 def move_in_triangle():
     print("Moving in triangle")
     for i in range(0, 100, 2):
         x = 400 + (100 - 400) * (i / 100)
         y = 500 + (100 - 500) * (i / 100)
+        draw_boy(x, y)
+
+    # 두 번째 변
+    for i in range(0, 100, 2):
+        x = 100 + (700 - 100) * (i / 100)
+        y = 100
         draw_boy(x, y)
 
 
